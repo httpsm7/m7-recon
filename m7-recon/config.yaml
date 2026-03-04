@@ -1,0 +1,31 @@
+tool:
+  name: "M7 Recon Tool"
+  version: "3.0"
+  author: "httpsm7"
+
+paths:
+  output_dir: "./output"
+  log_dir: "./logs"
+  input_dir: "./input"
+  state_file: "./output/state.json"
+
+timeouts:
+  http: 8
+  dns: 4
+  port: 2
+
+threads:
+  http: 30
+  port: 100
+  dns: 50
+
+tools:
+  subfinder: false
+  amass: false
+
+safety:
+  authorized_only: true
+
+report:
+  html: true
+  open_browser: false
